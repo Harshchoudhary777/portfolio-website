@@ -54,7 +54,7 @@ export function About() {
             <div className="relative">
               <div className="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-lg blur-xl opacity-20"></div>
               <ImageWithFallback
-                src="https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2234200789.jpg?c=original"
+                src="https://images.unsplash.com/photo-1719400471588-575b23e27bd7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGRldmVsb3BlciUyMGNvZGluZyUyMHdvcmtzcGFjZXxlbnwxfHx8fDE3NzI3NDgyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
                 alt="Developer workspace"
                 className="relative rounded-lg w-full h-96 object-cover border-2 border-cyan-500/20"
               />
